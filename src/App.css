@@ -1,0 +1,105 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Weather Card */
+.weather-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  transition: 0.4s;
+  color: #222;
+}
+
+/* Backgrounds based on weather */
+.sunny {
+  background: linear-gradient(135deg, #fce38a, #f38181);
+}
+
+.cloudy {
+  background: linear-gradient(135deg, #bdc3c7, #2c3e50);
+  color: white;
+}
+
+.rainy {
+  background: linear-gradient(135deg, #4b79a1, #283e51);
+  color: white;
+}
+
+.windy {
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+}
+
+/* Dark mode */
+.weather-card.dark {
+  background: #1e1e2f !important;
+  color: white;
+}
+
+.weather-card.dark input {
+  background: #333;
+  color: white;
+}
+
+/* Top bar */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Search */
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+
+.search-box button {
+  padding: 12px 16px;
+  border: none;
+  border-radius: 10px;
+  background: #667eea;
+  color: white;
+  cursor: pointer;
+}
+
+/* Toggle */
+.toggle {
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* Weather info */
+.icon {
+  font-size: 64px;
+  margin: 10px 0;
+}
+
+.error {
+  color: red;
+  margin-top: 10px;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .search-box {
+    flex-direction: column;
+  }
+}
